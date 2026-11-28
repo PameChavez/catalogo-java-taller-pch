@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       deploy:
-        description: Flujo para el despliegue del ZIP en AWS Lambda
+        description: Desplegar el ZIP en AWS Lambda
         type: boolean
         default: false
 
